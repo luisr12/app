@@ -6,3 +6,6 @@ app = FastAPI()
 def hello_world():
     return {"message": "Hello World"}
 
+@app.get("/goodbye")
+def goodbye_world():
+    return {"message": "Goodbye World"}
